@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="7V91Fe5_b74qr7Dk8U2V">
+    <mxGraphModel dx="639" dy="381" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XwljdmMIWTHAFOj9JU7--3" edge="1" parent="1" source="XwljdmMIWTHAFOj9JU7--1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XwljdmMIWTHAFOj9JU7--2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XwljdmMIWTHAFOj9JU7--1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Algus" vertex="1">
+          <mxGeometry height="30" width="80" x="80" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="XwljdmMIWTHAFOj9JU7--6" edge="1" parent="1" source="XwljdmMIWTHAFOj9JU7--2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XwljdmMIWTHAFOj9JU7--5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XwljdmMIWTHAFOj9JU7--2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillStyle=solid;gradientColor=light-dark(#000000,#FF8000);" value="tekita string andmetüübi muutuja &quot;sõnum&quot; mis on hetkel tühi&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="165" x="37.5" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="XwljdmMIWTHAFOj9JU7--8" edge="1" parent="1" source="XwljdmMIWTHAFOj9JU7--5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XwljdmMIWTHAFOj9JU7--7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XwljdmMIWTHAFOj9JU7--5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillStyle=solid;gradientColor=light-dark(#000000,#FF8000);" value="Kuva kasutajale sõnum: &quot;Hello, World!&quot;." vertex="1">
+          <mxGeometry height="70" width="165" x="37.5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="XwljdmMIWTHAFOj9JU7--10" edge="1" parent="1" source="XwljdmMIWTHAFOj9JU7--7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XwljdmMIWTHAFOj9JU7--9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XwljdmMIWTHAFOj9JU7--7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;gradientColor=light-dark(transparent,#80FF00);" value="&lt;font&gt;Oota kuna kasutaja sisestab muutujasse &quot;sõnum&quot; mingisuguse teksti.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="XwljdmMIWTHAFOj9JU7--12" edge="1" parent="1" source="XwljdmMIWTHAFOj9JU7--9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XwljdmMIWTHAFOj9JU7--11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XwljdmMIWTHAFOj9JU7--9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillStyle=solid;gradientColor=light-dark(#000000,#FF8000);" value="Kuva kasutajale muutujas &quot;sõnum&quot;&lt;div&gt;olev tekst.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="165" x="38" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="XwljdmMIWTHAFOj9JU7--11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Lõpp" vertex="1">
+          <mxGeometry height="30" width="80" x="80.5" y="510" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
